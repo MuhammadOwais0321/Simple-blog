@@ -1,0 +1,44 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.had {
+  text-transform: capitalize;
+  color: rgb(54, 5, 133);
+  font-family: "Momo Trust Display", sans-serif;
+}
+.para {
+  font-size: 15px;
+  font-family: "Momo Signature", cursive;
+}
+.cnt {
+  text-align: center;
+}
+.rit {
+  text-align: right;
+}
+
+.bakco {
+  background: linear-gradient(
+    to right,
+    rgba(10, 54, 71, 1) 0%,
+    rgba(179, 230, 200, 1) 50%,
+    rgba(102, 94, 20, 1) 100%
+  );
+}
+
+.dotline {
+  text-decoration: underline dotted;
+}
+.spsinlin {
+  line-height: 40px;
+}
+.mainpara {
+  font-family: "Momo Trust Display", sans-serif;
+}
+.mainpara2 {
+  font-family: "Momo Signature", cursive;
+  font-size: 30px;
+  line-height: 50px;
+  font-style: italic;
+}
